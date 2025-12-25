@@ -1,0 +1,6 @@
+void main() {
+  print('hellow');
+  for (int i = 10; i > 0; --i) {
+    print(i.toString());
+  }
+}
